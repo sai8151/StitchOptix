@@ -2,14 +2,14 @@
 
 A embroidery file optimization tool that reduces file sizes and improves stitch quality by removing unnecessarily small stitches. Available as both a Python library and an Android mobile application.
 
-## 📱 Mobile App
+## Mobile App
 
 The StitchOptix Android app is currently available for **closed testing** on Google Play:
 
 [**Download from Google Play Store**](https://play.google.com/store/apps/details?id=com.saidev.stitchoptix)
 
 #
-## 🧵 Overview
+## Overview
 
 StitchOptix analyzes embroidery patterns and intelligently removes stitches that are below a configurable minimum length threshold. This optimization process results in:
 
@@ -18,7 +18,7 @@ StitchOptix analyzes embroidery patterns and intelligently removes stitches that
 * **Better machine performance** - Smoother embroidery execution with fewer direction changes
 * **Preserved design integrity** - Smart filtering maintains the original pattern appearance
 
-## ✨ Features
+## Features
 
 ### Core Functionality
 
@@ -38,7 +38,7 @@ StitchOptix analyzes embroidery patterns and intelligently removes stitches that
 
 ## 
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 ### Python Core
 
@@ -56,7 +56,7 @@ StitchOptix analyzes embroidery patterns and intelligently removes stitches that
 * **Coroutines**: Asynchronous processing
 * **AndroidX**: Jetpack libraries
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Python Environment
 
@@ -83,7 +83,7 @@ git clone https://github.com/sai8151/stitchoptix.git
 # Build and run on device or emulator
 ```
 
-## 📖 Usage
+## Usage
 
 ### Python Library
 
@@ -109,7 +109,7 @@ MINIMUM_STITCH_LENGTH = 10  # 1.0mm (more aggressive)
 MINIMUM_STITCH_LENGTH = 20  # 2.0mm (more conservative)
 ```
 
-## 🔧 Algorithm Details
+## Algorithm Details
 
 ### Stitch Filtering Process
 
@@ -124,7 +124,7 @@ MINIMUM_STITCH_LENGTH = 20  # 2.0mm (more conservative)
 * **Pattern Validation**: Ensures output files maintain embroidery format standards
 * **Preview Generation**: Visual verification of optimization results
 
-## 📊 Performance Metrics
+## Performance Metrics
 
 Typical optimization results:
 
@@ -133,7 +133,7 @@ Typical optimization results:
 * **Processing Speed**: Sub-second processing for most files
 * **Quality Retention**: 99%+ visual pattern preservation
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Please see our contributing guidelines:
 
@@ -151,20 +151,20 @@ We welcome contributions! Please see our contributing guidelines:
 * **Performance**: Optimization for large files and batch processing
 * **Testing**: Expanded test coverage and quality assurance
 
-## ⚠️ Important Notes
+## Important Notes
 
 * **Backup Original Files**: Always keep copies of original embroidery files
 * **Test Results**: Verify optimized patterns before production embroidery
 * **Format Limitations**: Primary testing and optimization done with DST format
 * **Machine Compatibility**: Test optimized files with your specific embroidery machine
 
-## 🐛 Bug Reports & Support
+## Bug Reports & Support
 
 * **Issues**: Report bugs and request features via GitHub Issues
 * **Support**: Contact support through the mobile app or GitHub discussions
 * **Documentation**: Check the wiki for detailed documentation and examples
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 * **pyembroidery**: Excellent library for embroidery file manipulation
 * **Android Community**: Support and resources for mobile development
@@ -172,7 +172,8 @@ We welcome contributions! Please see our contributing guidelines:
 
 ---
 
-**StitchOptix** - Making embroidery files smaller, faster, and better, one stitch at a time. 🧵✨
+**StitchOptix** - Making embroidery files smaller, faster, and better, one stitch at a time.
+
 
 
 
